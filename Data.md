@@ -2,7 +2,7 @@
 
 ###  Current Swift container storage occupancy
 * ``zeusping-warts`` container in IODA project. This container contains the ``raw`` log files that are output by Scamper:
-  * speed at which it's growing ``10M addresses -> 2.7GB per hour -> 65GB per day -> 2 TB per month``
+  * speed at which it's growing ``10M addresses -> 4.5 GB per 10-minute round -> 2.7GB per hour -> 65GB per day -> 2 TB per month``
   * If we ping 10 times as many addresses (100M addresses in total), we will need roughly 20 TB per month to store the raw files. 
 
 * ``zeusping-processed`` will contain processed ZeusPing files. 
