@@ -6,10 +6,10 @@
   * If we ping 10 times as many addresses (100M addresses in total), we will need roughly 20 TB per month to store the raw files. 
 
 * ``zeusping-processed`` will contain processed ZeusPing files. 
-  * The first level of processed data keeps track of how many pings were sent and how many responses were received for each address.
-  * This first-level data, which takes up ~1/10th of the storage, is sufficient to allow outage detection. The processed dataset discards RTT info, however, and will therefore not allow us to study latency. But given that latency analysis is not in our immediate horizon, perhaps this is Ok, given the substantial reduction in storage space requirements.
-  * speed at which the first-level is growing ``10M addresses -> 300MB per hour -> 7.2GB per day -> 216 GB per month``
-  * If we ping 10 times as many addresses (100M addresses in total), we will need roughly 2.2 TB per month to store the first-level processed data.
+  * The first level of processed data keeps track of how many pings were and how many responses were received for each address. We keep track of this data at the per-VP level (i.e., for each address, we know which VPs pinged it and whether the response is an Echo Reply/Destination Unreachable/no-reply to each VP).
+  * This first-level data, which takes up ~1/20th of the storage, is sufficient to allow outage detection. The processed dataset discards RTT info, however, and will therefore not allow us to study latency. But given that latency analysis is not in our immediate horizon, perhaps this is Ok, given the substantial reduction in storage space requirements.
+  * speed at which the first-level is growing ``10M addresses -> 140 MB per hour -> 3.4GB per day -> ~100 GB per month``
+  * If we ping 10 times as many addresses (100M addresses in total), we will need roughly 1 TB per month to store the first-level processed data.
 
 ### Planning for proposals
   * Suppose we ask for 30 TB from Cisco.
