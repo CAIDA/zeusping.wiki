@@ -11,7 +11,6 @@
   * speed at which the first-level is growing ``10M addresses -> 140 MB per hour -> 3.4GB per day -> ~100 GB per month``
   * If we ping 10 times as many addresses (100M addresses in total), we will need roughly 1 TB per month to store the first-level processed data.
 
-### Planning for proposals
-  * Suppose we ask for 30 TB from Cisco.
-  * 30 TB would allow us to keep just about 1 full years' worth of processed data, with some breathing room. We will not retain ``raw`` log files.
-  * It would cost us $5K to get ~30 additional TB of Swift storage (awaiting confirmation from Dan).
+### Planning for the future
+  * 30 more TB would allow us to keep just about 1 full years' worth of processed data, with some breathing room. We will not retain ``raw`` log files.
+  * It would cost us roughly $5K to get ~30 additional TB of Swift storage.
